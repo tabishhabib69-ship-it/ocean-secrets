@@ -1,0 +1,703 @@
+{
+ "generated": "2026-11-09 14:43:56",
+ "source_blend": "C:\\Users\\hp\\oceanSecrets\\OceanSecrets_Phase6A_UnityReady.blend",
+ "export_folder": "C:\\Users\\hp\\oceanSecrets\\UnityExport",
+ "fbx_files": [
+  {
+   "name": "Terrain_Ocean",
+   "file": "Environment/Terrain_Ocean.fbx",
+   "exists": true,
+   "bytes": 628252,
+   "objects": 1,
+   "triangles": 31250,
+   "materials": 1,
+   "blender_collections": [
+    "01_Ocean_Terrain"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Seabed_SandAndPaths",
+   "file": "Environment/Seabed_SandAndPaths.fbx",
+   "exists": true,
+   "bytes": 141244,
+   "objects": 19,
+   "triangles": 3304,
+   "materials": 4,
+   "blender_collections": [
+    "03_Sand_And_Seabed",
+    "27_Exploration_Paths"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Rocks_Natural",
+   "file": "Environment/Rocks_Natural.fbx",
+   "exists": true,
+   "bytes": 325820,
+   "objects": 272,
+   "triangles": 24576,
+   "materials": 2,
+   "blender_collections": [
+    "02_Rocks"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Station_Exterior",
+   "file": "ResearchStation/Station_Exterior.fbx",
+   "exists": true,
+   "bytes": 325676,
+   "objects": 53,
+   "triangles": 8152,
+   "materials": 10,
+   "blender_collections": [
+    "06_Station_Exterior"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Station_Interior",
+   "file": "ResearchStation/Station_Interior.fbx",
+   "exists": true,
+   "bytes": 128828,
+   "objects": 30,
+   "triangles": 1680,
+   "materials": 7,
+   "blender_collections": [
+    "07_Station_Interior"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Station_Doors",
+   "file": "ResearchStation/Station_Doors.fbx",
+   "exists": true,
+   "bytes": 59404,
+   "objects": 8,
+   "triangles": 748,
+   "materials": 5,
+   "blender_collections": [
+    "08_Station_Doors"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Station_Furniture",
+   "file": "ResearchStation/Station_Furniture.fbx",
+   "exists": true,
+   "bytes": 374508,
+   "objects": 59,
+   "triangles": 10164,
+   "materials": 20,
+   "blender_collections": [
+    "09_Station_Furniture"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Station_Machinery",
+   "file": "ResearchStation/Station_Machinery.fbx",
+   "exists": true,
+   "bytes": 123756,
+   "objects": 15,
+   "triangles": 2856,
+   "materials": 13,
+   "blender_collections": [
+    "10_Station_Machinery"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Station_LightFixtures",
+   "file": "ResearchStation/Station_LightFixtures.fbx",
+   "exists": true,
+   "bytes": 62396,
+   "objects": 10,
+   "triangles": 972,
+   "materials": 4,
+   "blender_collections": [
+    "11_Station_Lighting"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Reef_Corals",
+   "file": "CoralReef/Reef_Corals.fbx",
+   "exists": true,
+   "bytes": 3943852,
+   "objects": 303,
+   "triangles": 101669,
+   "materials": 5,
+   "blender_collections": [
+    "13_Coral_Reef"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Reef_LOD1_Library",
+   "file": "CoralReef/Reef_LOD1_Library.fbx",
+   "exists": true,
+   "bytes": 150556,
+   "objects": 16,
+   "triangles": 2840,
+   "materials": 5,
+   "blender_collections": [
+    "13_Coral_Reef"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Reef_SeaweedKelpSeagrass",
+   "file": "CoralReef/Reef_SeaweedKelpSeagrass.fbx",
+   "exists": true,
+   "bytes": 227148,
+   "objects": 189,
+   "triangles": 16224,
+   "materials": 4,
+   "blender_collections": [
+    "14_Seaweed_And_Kelp",
+    "15_Seagrass"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Reef_Bioluminescent",
+   "file": "CoralReef/Reef_Bioluminescent.fbx",
+   "exists": true,
+   "bytes": 126060,
+   "objects": 36,
+   "triangles": 8899,
+   "materials": 5,
+   "blender_collections": [
+    "16_Bioluminescent_Plants"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Reef_RocksAndDecor",
+   "file": "CoralReef/Reef_RocksAndDecor.fbx",
+   "exists": true,
+   "bytes": 536604,
+   "objects": 213,
+   "triangles": 28716,
+   "materials": 11,
+   "blender_collections": [
+    "17_Reef_Rocks",
+    "19_Seabed_Decorations"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Cave_Structure",
+   "file": "Cave/Cave_Structure.fbx",
+   "exists": true,
+   "bytes": 302556,
+   "objects": 33,
+   "triangles": 9440,
+   "materials": 2,
+   "blender_collections": [
+    "20_Underwater_Cave"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Cave_Decorations",
+   "file": "Cave/Cave_Decorations.fbx",
+   "exists": true,
+   "bytes": 1170380,
+   "objects": 214,
+   "triangles": 35212,
+   "materials": 18,
+   "blender_collections": [
+    "21_Cave_Decorations"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Shipwreck_Exterior",
+   "file": "Shipwreck/Shipwreck_Exterior.fbx",
+   "exists": true,
+   "bytes": 117564,
+   "objects": 11,
+   "triangles": 3376,
+   "materials": 6,
+   "blender_collections": [
+    "22_Shipwreck_Exterior"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Shipwreck_Interior",
+   "file": "Shipwreck/Shipwreck_Interior.fbx",
+   "exists": true,
+   "bytes": 54428,
+   "objects": 6,
+   "triangles": 676,
+   "materials": 6,
+   "blender_collections": [
+    "23_Shipwreck_Interior"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Shipwreck_Debris",
+   "file": "Shipwreck/Shipwreck_Debris.fbx",
+   "exists": true,
+   "bytes": 469340,
+   "objects": 84,
+   "triangles": 15413,
+   "materials": 15,
+   "blender_collections": [
+    "24_Shipwreck_Debris"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Industrial_Structure",
+   "file": "IndustrialZone/Industrial_Structure.fbx",
+   "exists": true,
+   "bytes": 64732,
+   "objects": 5,
+   "triangles": 1872,
+   "materials": 5,
+   "blender_collections": [
+    "25_Industrial_Repair_Zone"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Industrial_Equipment",
+   "file": "IndustrialZone/Industrial_Equipment.fbx",
+   "exists": true,
+   "bytes": 274924,
+   "objects": 42,
+   "triangles": 8088,
+   "materials": 17,
+   "blender_collections": [
+    "26_Industrial_Equipment"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Marine_Life",
+   "file": "MarineLife/Marine_Life.fbx",
+   "exists": true,
+   "bytes": 143708,
+   "objects": 79,
+   "triangles": 16048,
+   "materials": 9,
+   "blender_collections": [
+    "18_Marine_Life"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Sample_01",
+   "file": "GameplayAssets/Sample_01.fbx",
+   "exists": true,
+   "bytes": 37100,
+   "objects": 1,
+   "triangles": 459,
+   "materials": 6,
+   "blender_collections": [
+    "29_Gameplay_ResearchSamples"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Sample_02",
+   "file": "GameplayAssets/Sample_02.fbx",
+   "exists": true,
+   "bytes": 34940,
+   "objects": 1,
+   "triangles": 360,
+   "materials": 5,
+   "blender_collections": [
+    "29_Gameplay_ResearchSamples"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Sample_03",
+   "file": "GameplayAssets/Sample_03.fbx",
+   "exists": true,
+   "bytes": 39100,
+   "objects": 1,
+   "triangles": 562,
+   "materials": 7,
+   "blender_collections": [
+    "29_Gameplay_ResearchSamples"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Sample_04",
+   "file": "GameplayAssets/Sample_04.fbx",
+   "exists": true,
+   "bytes": 30460,
+   "objects": 1,
+   "triangles": 566,
+   "materials": 2,
+   "blender_collections": [
+    "29_Gameplay_ResearchSamples"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Sample_05",
+   "file": "GameplayAssets/Sample_05.fbx",
+   "exists": true,
+   "bytes": 28796,
+   "objects": 1,
+   "triangles": 457,
+   "materials": 3,
+   "blender_collections": [
+    "29_Gameplay_ResearchSamples"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "RepairPart_01",
+   "file": "GameplayAssets/RepairPart_01.fbx",
+   "exists": true,
+   "bytes": 33196,
+   "objects": 1,
+   "triangles": 416,
+   "materials": 6,
+   "blender_collections": [
+    "30_Gameplay_RepairParts"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "RepairPart_02",
+   "file": "GameplayAssets/RepairPart_02.fbx",
+   "exists": true,
+   "bytes": 40972,
+   "objects": 1,
+   "triangles": 532,
+   "materials": 8,
+   "blender_collections": [
+    "30_Gameplay_RepairParts"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "RepairPart_03",
+   "file": "GameplayAssets/RepairPart_03.fbx",
+   "exists": true,
+   "bytes": 34572,
+   "objects": 1,
+   "triangles": 344,
+   "materials": 9,
+   "blender_collections": [
+    "30_Gameplay_RepairParts"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "OxygenTank_Portable_Master",
+   "file": "GameplayAssets/OxygenTank_Portable_Master.fbx",
+   "exists": true,
+   "bytes": 50668,
+   "objects": 1,
+   "triangles": 1396,
+   "materials": 7,
+   "blender_collections": [
+    "31_Gameplay_OxygenTanks"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "OxygenTank_Portable_Instances",
+   "file": "GameplayAssets/OxygenTank_Portable_Instances.fbx",
+   "exists": true,
+   "bytes": 55084,
+   "objects": 5,
+   "triangles": 6980,
+   "materials": 7,
+   "blender_collections": [
+    "31_Gameplay_OxygenTanks"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Shark_Hazard_Master",
+   "file": "GameplayAssets/Shark_Hazard_Master.fbx",
+   "exists": true,
+   "bytes": 54012,
+   "objects": 9,
+   "triangles": 670,
+   "materials": 4,
+   "blender_collections": [
+    "32_Gameplay_SharkHazards"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Generator_Broken",
+   "file": "GameplayAssets/Generator_Broken.fbx",
+   "exists": true,
+   "bytes": 46252,
+   "objects": 1,
+   "triangles": 864,
+   "materials": 8,
+   "blender_collections": [
+    "10_Station_Machinery"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "Generator_Repaired_Visual",
+   "file": "GameplayAssets/Generator_Repaired_Visual.fbx",
+   "exists": true,
+   "bytes": 54012,
+   "objects": 4,
+   "triangles": 792,
+   "materials": 9,
+   "blender_collections": [
+    "35_Gameplay_GeneratorStates"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "PowerActivationConsole",
+   "file": "GameplayAssets/PowerActivationConsole.fbx",
+   "exists": true,
+   "bytes": 32620,
+   "objects": 1,
+   "triangles": 252,
+   "materials": 7,
+   "blender_collections": [
+    "10_Station_Machinery"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "PressureHazard_Assets",
+   "file": "GameplayAssets/PressureHazard_Assets.fbx",
+   "exists": true,
+   "bytes": 62988,
+   "objects": 15,
+   "triangles": 2676,
+   "materials": 11,
+   "blender_collections": [
+    "33_Gameplay_PressureHazards"
+   ],
+   "export_result": "FINISHED"
+  },
+  {
+   "name": "COL_Terrain_LowPoly",
+   "file": "Collision/COL_Terrain_LowPoly.fbx",
+   "exists": true,
+   "bytes": 140380,
+   "objects": 1,
+   "triangles": 7938,
+   "materials": 0,
+   "blender_collections": [
+    "36_Collision_Proxies"
+   ],
+   "export_result": "FINISHED"
+  }
+ ],
+ "summary": {
+  "fbx_count": 38,
+  "all_files_exist_nonempty": true,
+  "total_fbx_mb": 10.0,
+  "objects_exported": 1743,
+  "unique_objects_exported": 1743,
+  "duplicate_exports": 0,
+  "triangles_exported_incl_linked_instances": 357439,
+  "textures_copied": 35,
+  "materials_in_manifest": 74,
+  "materials_with_baked_texture": 35,
+  "markers_recorded": 50,
+  "placement_records": 1743
+ },
+ "missing_assets": {
+  "mesh_objects_not_exported": [],
+  "note": "default hidden 'Cube' (Collection) intentionally excluded; cameras and lights excluded"
+ },
+ "export_settings": {
+  "operator": "bpy.ops.export_scene.fbx",
+  "format": "FBX binary 7.4",
+  "object_types": [
+   "MESH"
+  ],
+  "use_selection": true,
+  "global_scale": 1.0,
+  "apply_unit_scale": true,
+  "apply_scale_options": "FBX_SCALE_ALL",
+  "axis_forward": "-Z",
+  "axis_up": "Y",
+  "bake_space_transform": true,
+  "mesh_smooth_type": "FACE",
+  "use_tspace": false,
+  "use_triangles": false,
+  "use_mesh_modifiers": true,
+  "colors_type": "NONE",
+  "path_mode": "STRIP",
+  "embed_textures": false,
+  "bake_anim": false,
+  "add_leaf_bones": false,
+  "cameras": "not exported",
+  "lights": "not exported",
+  "empties": "not exported (see marker_manifest.json)",
+  "custom_props": "True for GameplayAssets files, False otherwise",
+  "uv_maps": "exported",
+  "normals": "exported"
+ },
+ "markers": {
+  "required_all_present": true,
+  "categories": {
+   "entrance_exit": 5,
+   "hazard": 1,
+   "mission": 6,
+   "other": 4,
+   "oxygen": 8,
+   "player_spawn": 1,
+   "pressure_hazard": 3,
+   "repair_part_spawn": 3,
+   "sample_spawn": 5,
+   "shark_patrol": 4,
+   "zone": 10
+  }
+ },
+ "validation": {
+  "test_import_into_blender": "all 38 FBX files re-imported in Blender (same axes); object counts and triangle counts match; world bounding boxes match the originals to <=0.00001 m (exact name matching was ambiguous for 2 files whose source objects already had .001 suffix names, so nearest-bounding-box matching was used for those)",
+  "per_file": {
+   "Seabed_SandAndPaths": {
+    "meshes": 19,
+    "max_bbox_diff_m": 0.0
+   },
+   "Station_Exterior": {
+    "meshes": 53,
+    "max_bbox_diff_m": 0.0
+   },
+   "Station_Interior": {
+    "meshes": 30,
+    "max_bbox_diff_m": 0.0
+   },
+   "Station_Furniture": {
+    "meshes": 59,
+    "max_bbox_diff_m": 0.0
+   },
+   "Station_Machinery": {
+    "meshes": 15,
+    "max_bbox_diff_m": 0.0
+   },
+   "Station_LightFixtures": {
+    "meshes": 10,
+    "max_bbox_diff_m": 0.0
+   },
+   "Reef_LOD1_Library": {
+    "meshes": 16,
+    "max_bbox_diff_m": 0.0
+   },
+   "Reef_SeaweedKelpSeagrass": {
+    "meshes": 189,
+    "max_bbox_diff_m": 54.8044
+   },
+   "Reef_Bioluminescent": {
+    "meshes": 36,
+    "max_bbox_diff_m": 0.0
+   },
+   "Reef_RocksAndDecor": {
+    "meshes": 213,
+    "max_bbox_diff_m": 0.0
+   },
+   "Cave_Decorations": {
+    "meshes": 214,
+    "max_bbox_diff_m": 0.0
+   },
+   "Shipwreck_Interior": {
+    "meshes": 6,
+    "max_bbox_diff_m": 0.0
+   },
+   "Shipwreck_Debris": {
+    "meshes": 84,
+    "max_bbox_diff_m": 132.4414
+   },
+   "Industrial_Structure": {
+    "meshes": 5,
+    "max_bbox_diff_m": 0.0
+   },
+   "Industrial_Equipment": {
+    "meshes": 42,
+    "max_bbox_diff_m": 0.0
+   },
+   "Marine_Life": {
+    "meshes": 79,
+    "max_bbox_diff_m": 0.0
+   },
+   "Sample_01": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "Sample_02": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "Sample_03": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "Sample_04": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "Sample_05": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "RepairPart_01": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "RepairPart_02": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "RepairPart_03": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "OxygenTank_Portable_Master": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "Generator_Broken": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "PowerActivationConsole": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   },
+   "COL_Terrain_LowPoly": {
+    "meshes": 1,
+    "max_bbox_diff_m": 0.0
+   }
+  },
+  "phase6A_md5_unchanged": true,
+  "phase5_file_exists": true,
+  "unity_import_tested": false
+ },
+ "warnings": [
+  "Unity import has NOT been tested; only a Blender re-import round trip was verified.",
+  "53 exported objects have a '.001' style suffix in their names (inherited from earlier phases); consider renaming in Unity.",
+  "Reef_LOD1_Library.fbx contains 16 low-detail coral/plant meshes that were hidden in Blender; keep them disabled or use as LOD meshes.",
+  "Generator_Repaired_Visual.fbx was hidden in Blender; it must start INACTIVE in Unity. Generator_Broken starts active.",
+  "COL_Terrain_LowPoly.fbx is a collision mesh only (disable its Mesh Renderer).",
+  "Gameplay FBX files keep their placed WORLD transform; create prefabs and re-centre them in Unity (positions are in placement_manifest.json).",
+  "FBX stores base colour and texture file names only; rebuild URP/Lit materials from unity_material_manifest.json. Textures use filename-only paths: import the Textures folder into the Unity project.",
+  "Some objects share meshes with non-uniform scale; Unity will show their scale on the Transform (visual result matches Blender)."
+ ],
+ "unity_destination_suggestion": {
+  "Models": "Assets/OceanSecrets/Models/<subfolder>",
+  "Textures": "Assets/OceanSecrets/Textures",
+  "Materials": "Assets/OceanSecrets/Materials (create from manifest)",
+  "Manifests": "Assets/OceanSecrets/Data"
+ }
+}

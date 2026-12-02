@@ -1,0 +1,41 @@
+Feature,Existing_Status,Scene_Integrated,Tested,Reusable_Assets,Missing_Work,Priority,Risk,Evidence
+Scientist walk/run,COMPLETE,Yes,Automated hook (A4/A9),PlayerController,Real keyboard check,Done,Low,Phase1 regression run4
+Diver walk,COMPLETE,Yes,Automated hook,PlayerController,None,Done,Low,regression C#.5/.12/.20
+Swimming,COMPLETE,Yes,Automated hook,PlayerController,None,Done,Low,regression C#.14/.21
+Ascend/Descend,COMPLETE,Yes,Automated hook,PlayerController,None,Done,Low,regression C#.23
+Walk/Swim toggle (G),COMPLETE,Yes,Automated hook,PlayerController,None,Done,Low,regression C#.6/.19/.24/.25
+Seabed clearance,COMPLETE,Yes,Automated hook,PlayerController,None,Done,Low,regression C#.22
+Suit switching,COMPLETE,Yes,Automated hook,AirlockSuitStation,Optional lab locker variant,Done,Low,regression C#.5/.33
+Third-person camera,COMPLETE,Yes,Automated (G1/G2),ThirdPersonCamera,Real mouse check,Done,Low,regression G1/G2
+Airlock doors/interlock,COMPLETE,Yes,Automated (D1-D11),AirlockController/AirlockDoor,Backup-power rule,Done,Medium,regression D/F2
+Flooding/draining,COMPLETE,Yes,Automated (7.8 s),AirlockController,Audio,Done,Low,regression C#.10/.31
+Interaction system (E/LOS),COMPLETE,Yes,Automated (E1-E5),Interactable/PlayerInteractor,Hold/requirement interactions,Done,Low,regression E
+Gameplay HUD,PARTIAL,Yes,Automated text checks,GameplayHUD (6 TMP texts),Objective/O2/inventory/icons; 1280x720 overlap fix,A,Medium,shots_w_base/1_StationInterior.png
+Performance tier PC_Optimized,PARTIAL,Yes (default),Benchmark partial,PC_Optimized_RPAsset,Final-tier benchmark + regression,0,High,raw/bench_after_run1-2; final_after incomplete
+Windows release build,NOT STARTED,n/a,No,Phase2Build.cs,Run release build,0,High,Builds/Windows has only dev builds
+GameManager/state,NOT STARTED,No,No,GameplayEvents static-reset pattern,All,A,High,no script
+Mission/Objective system,NOT STARTED,No,No,Markers_mission (6 markers),All,A,High,no script
+Inventory,NOT STARTED,No,No,-,All,A,Medium,no script
+Research terminal,NOT STARTED,No,No,Terminal_Lab_Wall; Display_Lab_01/02; ConsoleInteractable pattern,Script + UI,B,Low,scene query
+Research samples (5),PARTIAL (art placed),Yes (visual only),No,Sample_01..05 at spawn markers,Pickup trigger/logic; reach test,B,Medium,GameplayRoot/01_ResearchSamples
+Oxygen system,NOT STARTED,No,No,5 portable tanks + OxygenRefill_ControlPanel,All,B,High,GameplayRoot/03_OxygenTanks
+Navigation/compass,NOT STARTED,No,No,OceanSecrets_Markers (11 groups),All,B,Medium,scene query
+Research analyzer,NOT STARTED,No,No,Specimen_Tank_01/02; WallScreen_Control_*,Script + progress UI,B/C,Low,scene query
+Power failure,NOT STARTED,No,No,Interior_Lights group (11); Fixture_Emergency_* meshes,Controller + emergency lights + alarm,C,Critical (soft-lock),OceanSecrets_Lighting
+Flashlight/headlamp,NOT STARTED,No,No,Humanoid bones hand_r/head,Model + controller + F action,C,Medium (GPU),Animator bone query
+Diagnostic terminal,NOT STARTED,No,No,PowerActivationConsole; Mission01_PowerConsole marker,Script + UI,C,Low,scene query
+Repair parts (3),PARTIAL (art placed),Yes (visual only),No,RepairPart_01..03 at cave/ship/industrial,Pickup logic; reach test,D,Medium,GameplayRoot/02_RepairParts
+Map,NOT STARTED,No,No,Markers + world-bounds manifest,Map texture + UI,D,Low,Manifests/blender_world_bounds_unity_axes.json
+Generator repair,PARTIAL (art states),Yes (visual only),No,Generator_Broken + Generator_Repaired_Visual (inactive),Interaction + swap + power restore,D,Low,GameplayRoot/06_GeneratorStates
+Final research + discovery,NOT STARTED,No,No,Analyzer (stage B/C),Result panel,E,Low,-
+Score/rank/time,NOT STARTED,No,No,-,ScoreManager + results UI,E,Low,-
+Ending cinematic,PARTIAL (tooling),Yes (inactive tour),No,TrailerCameraTour 11_FinalShowcase; Timeline/Cinemachine,Sequence + results,E,Medium (GPU in wide shots),CameraTour hierarchy
+Intro cinematic,PARTIAL (tooling),Yes (inactive tour),No,Tour 01_StationInterior + look-at targets,Sequence + subtitles + skip,F,Medium,CameraTour hierarchy
+Splash screen,NOT STARTED,No,No,TMP,Scene + art + async load,F,Low,-
+Main menu,NOT STARTED,No,No,-,Scene + EventSystem + UI map,F,Medium,0 EventSystem
+Pause/settings,NOT STARTED,No,No,-,Pause state + settings UI,F,Medium,Esc used for cursor
+Save/load,NOT STARTED,No,No,-,SaveManager + checkpoints,F,High (consistency),-
+Audio,NOT STARTED,No,No,-,All sound assets + mixer,F,Low,0 audio files
+Subtitles/dialogue,NOT STARTED,No,No,GameplayEvents.ShowMessage,Subtitle system,F,Low,-
+Shark hazard,PARTIAL (static mesh),Yes (off-map at x=140),No,Shark_Hazard_Master + 4 patrol markers,Out of story scope,Later,Medium,GameplayRoot/04_SharkHazard
+Pressure hazards,PARTIAL (props),Yes,No,3 hazard groups,Optional damage zones,Later,Low,GameplayRoot/05_PressureHazards

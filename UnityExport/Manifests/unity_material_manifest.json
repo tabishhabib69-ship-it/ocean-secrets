@@ -1,0 +1,1830 @@
+{
+ "Artifact_Patina": {
+  "base_color_rgb": [
+   0.22,
+   0.38,
+   0.3
+  ],
+  "base_color_map": "Artifact_Patina_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.44,
+   0.562,
+   0.506
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.5,
+  "smoothness_unity": 0.4,
+  "roughness_blender": 0.6,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 1,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Buoy_Red": {
+  "base_color_rgb": [
+   0.75,
+   0.08,
+   0.05
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 12,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Buoy_White": {
+  "base_color_rgb": [
+   0.85,
+   0.87,
+   0.88
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 12,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Cable_Black": {
+  "base_color_rgb": [
+   0.015,
+   0.015,
+   0.017
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.4,
+  "roughness_blender": 0.6,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 20,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Cave_Crystal_Blue": {
+  "base_color_rgb": [
+   0.08,
+   0.15,
+   0.55
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.85,
+  "roughness_blender": 0.15,
+  "emission_rgb": [
+   0.15,
+   0.3,
+   1.0
+  ],
+  "emission_strength": 1.8,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 7,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Cave_Crystal_Cyan": {
+  "base_color_rgb": [
+   0.1,
+   0.4,
+   0.5
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.85,
+  "roughness_blender": 0.15,
+  "emission_rgb": [
+   0.15,
+   0.8,
+   0.95
+  ],
+  "emission_strength": 1.8,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 10,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Cave_Rock_Dark": {
+  "base_color_rgb": [
+   0.075,
+   0.085,
+   0.1
+  ],
+  "base_color_map": "Cave_Rock_Dark_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.244,
+   0.262,
+   0.289
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.2,
+  "roughness_blender": 0.8,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 130,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Cave_Sediment": {
+  "base_color_rgb": [
+   0.26,
+   0.23,
+   0.19
+  ],
+  "base_color_map": "Cave_Sediment_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.474,
+   0.453,
+   0.416
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.05,
+  "roughness_blender": 0.95,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 17,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Copper_Brass": {
+  "base_color_rgb": [
+   0.75,
+   0.42,
+   0.2
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 1.0,
+  "smoothness_unity": 0.65,
+  "roughness_blender": 0.35,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 31,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Coral_Blue": {
+  "base_color_rgb": [
+   0.36,
+   0.55,
+   0.74
+  ],
+  "base_color_map": "Coral_Blue_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.554,
+   0.695,
+   0.816
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 21,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Coral_Orange": {
+  "base_color_rgb": [
+   0.82,
+   0.38,
+   0.18
+  ],
+  "base_color_map": "Coral_Orange_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.835,
+   0.573,
+   0.402
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.45,
+  "roughness_blender": 0.55,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 136,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Coral_Pink": {
+  "base_color_rgb": [
+   0.72,
+   0.33,
+   0.42
+  ],
+  "base_color_map": "Coral_Pink_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.794,
+   0.542,
+   0.627
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.45,
+  "roughness_blender": 0.55,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 106,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Coral_Purple": {
+  "base_color_rgb": [
+   0.42,
+   0.24,
+   0.58
+  ],
+  "base_color_map": "Coral_Purple_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.618,
+   0.464,
+   0.72
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.45,
+  "roughness_blender": 0.55,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 100,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Coral_Yellow": {
+  "base_color_rgb": [
+   0.85,
+   0.7,
+   0.2
+  ],
+  "base_color_map": "Coral_Yellow_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.858,
+   0.761,
+   0.413
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.45,
+  "roughness_blender": 0.55,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 22,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Crab_Red": {
+  "base_color_rgb": [
+   0.6,
+   0.2,
+   0.12
+  ],
+  "base_color_map": "Crab_Red_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.706,
+   0.413,
+   0.344
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 8,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Cylinder_Blue": {
+  "base_color_rgb": [
+   0.08,
+   0.3,
+   0.65
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.5,
+  "smoothness_unity": 0.65,
+  "roughness_blender": 0.35,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 15,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Cylinder_White": {
+  "base_color_rgb": [
+   0.88,
+   0.9,
+   0.92
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.4,
+  "smoothness_unity": 0.6,
+  "roughness_blender": 0.4,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 7,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Dark_Steel": {
+  "base_color_rgb": [
+   0.05,
+   0.055,
+   0.065
+  ],
+  "base_color_map": "Dark_Steel_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.189,
+   0.199,
+   0.217
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 1.0,
+  "smoothness_unity": 0.62,
+  "roughness_blender": 0.38,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 167,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Dirty_Glass": {
+  "base_color_rgb": [
+   0.2,
+   0.32,
+   0.32
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 1,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Emissive_Amber_Warning": {
+  "base_color_rgb": [
+   1.0,
+   0.6,
+   0.05
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": [
+   1.0,
+   0.55,
+   0.05
+  ],
+  "emission_strength": 5.0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 24,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Emissive_Cyan_Light": {
+  "base_color_rgb": [
+   0.1,
+   0.8,
+   1.0
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": [
+   0.1,
+   0.85,
+   1.0
+  ],
+  "emission_strength": 6.0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 41,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Emissive_Green_Exit": {
+  "base_color_rgb": [
+   0.05,
+   1.0,
+   0.2
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": [
+   0.05,
+   1.0,
+   0.2
+  ],
+  "emission_strength": 5.0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 18,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Emissive_Red_Warning": {
+  "base_color_rgb": [
+   1.0,
+   0.05,
+   0.03
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": [
+   1.0,
+   0.05,
+   0.02
+  ],
+  "emission_strength": 8.0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 48,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Emissive_White_Light": {
+  "base_color_rgb": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emission_strength": 8.0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 1,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Fish_Blue": {
+  "base_color_rgb": [
+   0.15,
+   0.4,
+   0.75
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.6,
+  "roughness_blender": 0.4,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 15,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Fish_Dark": {
+  "base_color_rgb": [
+   0.04,
+   0.05,
+   0.08
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 20,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Fish_Orange": {
+  "base_color_rgb": [
+   0.9,
+   0.4,
+   0.1
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.6,
+  "roughness_blender": 0.4,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 5,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Fish_White": {
+  "base_color_rgb": [
+   0.85,
+   0.87,
+   0.9
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.6,
+  "roughness_blender": 0.4,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 5,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Fish_Yellow": {
+  "base_color_rgb": [
+   0.9,
+   0.75,
+   0.15
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.6,
+  "roughness_blender": 0.4,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 15,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Floor_Grate": {
+  "base_color_rgb": [
+   0.12,
+   0.13,
+   0.14
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 1.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 6,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Glow_Blue": {
+  "base_color_rgb": [
+   0.06,
+   0.15,
+   0.5
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": [
+   0.15,
+   0.3,
+   1.0
+  ],
+  "emission_strength": 0.8,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 14,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Glow_Cyan": {
+  "base_color_rgb": [
+   0.08,
+   0.4,
+   0.45
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": [
+   0.1,
+   0.8,
+   0.9
+  ],
+  "emission_strength": 0.9,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 12,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Glow_Mineral": {
+  "base_color_rgb": [
+   0.1,
+   0.3,
+   0.5
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.8,
+  "roughness_blender": 0.2,
+  "emission_rgb": [
+   0.2,
+   0.6,
+   1.0
+  ],
+  "emission_strength": 1.3,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 31,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Glow_Purple": {
+  "base_color_rgb": [
+   0.3,
+   0.1,
+   0.5
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": [
+   0.6,
+   0.2,
+   0.9
+  ],
+  "emission_strength": 0.8,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 25,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Hazard_Yellow_Black": {
+  "base_color_rgb": [
+   0.9,
+   0.7,
+   0.05
+  ],
+  "base_color_map": "Hazard_Yellow_Black_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.562,
+   0.51,
+   0.2
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.45,
+  "roughness_blender": 0.55,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 78,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Industrial_Concrete": {
+  "base_color_rgb": [
+   0.4,
+   0.4,
+   0.38
+  ],
+  "base_color_map": "Industrial_Concrete_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.566,
+   0.572,
+   0.56
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.05,
+  "roughness_blender": 0.95,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 17,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Industrial_DarkMetal": {
+  "base_color_rgb": [
+   0.045,
+   0.05,
+   0.058
+  ],
+  "base_color_map": "Industrial_DarkMetal_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.192,
+   0.208,
+   0.226
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 1.0,
+  "smoothness_unity": 0.55,
+  "roughness_blender": 0.45,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 53,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Industrial_Orange": {
+  "base_color_rgb": [
+   0.82,
+   0.36,
+   0.06
+  ],
+  "base_color_map": "Industrial_Orange_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.802,
+   0.554,
+   0.258
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.4,
+  "smoothness_unity": 0.45,
+  "roughness_blender": 0.55,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 31,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Jellyfish_Pale": {
+  "base_color_rgb": [
+   0.7,
+   0.55,
+   0.85
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": [
+   0.5,
+   0.3,
+   0.8
+  ],
+  "emission_strength": 0.6,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 7,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Kelp_DarkGreen": {
+  "base_color_rgb": [
+   0.12,
+   0.3,
+   0.12
+  ],
+  "base_color_map": "Kelp_DarkGreen_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.334,
+   0.512,
+   0.354
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.55,
+  "roughness_blender": 0.45,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 34,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Machinery_Damaged": {
+  "base_color_rgb": [
+   0.26,
+   0.22,
+   0.19
+  ],
+  "base_color_map": "Machinery_Damaged_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.481,
+   0.409,
+   0.363
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.7,
+  "smoothness_unity": 0.3,
+  "roughness_blender": 0.7,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 18,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Marine_Growth": {
+  "base_color_rgb": [
+   0.14,
+   0.27,
+   0.1
+  ],
+  "base_color_map": "Marine_Growth_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.349,
+   0.479,
+   0.308
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.15,
+  "roughness_blender": 0.85,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 5,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Material": {
+  "base_color_rgb": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 1,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Painted_Metal_Grey": {
+  "base_color_rgb": [
+   0.3,
+   0.33,
+   0.36
+  ],
+  "base_color_map": "Painted_Metal_Grey_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.484,
+   0.503,
+   0.52
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.6,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 70,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Painted_Metal_White": {
+  "base_color_rgb": [
+   0.78,
+   0.8,
+   0.83
+  ],
+  "base_color_map": "Painted_Metal_White_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.774,
+   0.782,
+   0.792
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.5,
+  "smoothness_unity": 0.55,
+  "roughness_blender": 0.45,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 13,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Part_Glow_Orange": {
+  "base_color_rgb": [
+   0.8,
+   0.4,
+   0.08
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.2,
+  "smoothness_unity": 0.6,
+  "roughness_blender": 0.4,
+  "emission_rgb": [
+   1.0,
+   0.5,
+   0.1
+  ],
+  "emission_strength": 1.2,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 6,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Plastic_Crate_Orange": {
+  "base_color_rgb": [
+   0.8,
+   0.33,
+   0.05
+  ],
+  "base_color_map": "Plastic_Crate_Orange_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.757,
+   0.51,
+   0.211
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 12,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Plastic_Panel_Grey": {
+  "base_color_rgb": [
+   0.22,
+   0.24,
+   0.27
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.6,
+  "roughness_blender": 0.4,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 17,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Plastic_Panel_White": {
+  "base_color_rgb": [
+   0.85,
+   0.87,
+   0.9
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.65,
+  "roughness_blender": 0.35,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 22,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Reef_Rock": {
+  "base_color_rgb": [
+   0.24,
+   0.21,
+   0.2
+  ],
+  "base_color_map": "Reef_Rock_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.434,
+   0.418,
+   0.421
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.15,
+  "roughness_blender": 0.85,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 166,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Reinforced_Glass": {
+  "base_color_rgb": [
+   0.6,
+   0.85,
+   0.95
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.95,
+  "roughness_blender": 0.05,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Fade/Transparent",
+  "alpha": 0.25,
+  "double_sided_recommended": true,
+  "objects_using": 21,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Rock_DarkWet": {
+  "base_color_rgb": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "base_color_map": "Rock_DarkWet_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.254,
+   0.265,
+   0.277
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.65,
+  "roughness_blender": 0.35,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 151,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Rubber_Floor": {
+  "base_color_rgb": [
+   0.035,
+   0.04,
+   0.045
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.1,
+  "roughness_blender": 0.9,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 8,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Rusted_Metal": {
+  "base_color_rgb": [
+   0.33,
+   0.14,
+   0.06
+  ],
+  "base_color_map": "Rusted_Metal_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.472,
+   0.338,
+   0.256
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.6,
+  "smoothness_unity": 0.2,
+  "roughness_blender": 0.8,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 8,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Sand_Light": {
+  "base_color_rgb": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "base_color_map": "Sand_Light_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.791,
+   0.763,
+   0.682
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.1,
+  "roughness_blender": 0.9,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 42,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Screen_Glow_Blue": {
+  "base_color_rgb": [
+   0.02,
+   0.04,
+   0.12
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.8,
+  "roughness_blender": 0.2,
+  "emission_rgb": [
+   0.15,
+   0.3,
+   1.0
+  ],
+  "emission_strength": 1.5,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 7,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Screen_Glow_Cyan": {
+  "base_color_rgb": [
+   0.02,
+   0.1,
+   0.12
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.8,
+  "roughness_blender": 0.2,
+  "emission_rgb": [
+   0.1,
+   0.85,
+   1.0
+  ],
+  "emission_strength": 1.5,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 21,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Seagrass_Green": {
+  "base_color_rgb": [
+   0.3,
+   0.6,
+   0.22
+  ],
+  "base_color_map": "Seagrass_Green_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.518,
+   0.718,
+   0.454
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.45,
+  "roughness_blender": 0.55,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 143,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Seaweed_Green": {
+  "base_color_rgb": [
+   0.18,
+   0.5,
+   0.22
+  ],
+  "base_color_map": "Seaweed_Green_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.402,
+   0.654,
+   0.454
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 35,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Seaweed_Turquoise": {
+  "base_color_rgb": [
+   0.1,
+   0.55,
+   0.5
+  ],
+  "base_color_map": "Seaweed_Turquoise_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.308,
+   0.678,
+   0.654
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 28,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Sediment_Patch": {
+  "base_color_rgb": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "base_color_map": "Sediment_Patch_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.546,
+   0.52,
+   0.449
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.05,
+  "roughness_blender": 0.95,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 17,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Shark_Belly": {
+  "base_color_rgb": [
+   0.78,
+   0.83,
+   0.86
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 1,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Shark_Dark": {
+  "base_color_rgb": [
+   0.02,
+   0.025,
+   0.035
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.7,
+  "roughness_blender": 0.3,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 4,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Shark_GrayBlue": {
+  "base_color_rgb": [
+   0.22,
+   0.3,
+   0.37
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.55,
+  "roughness_blender": 0.45,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 6,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Shark_Tooth": {
+  "base_color_rgb": [
+   0.92,
+   0.92,
+   0.88
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.65,
+  "roughness_blender": 0.35,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 1,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Shell_Pearl": {
+  "base_color_rgb": [
+   0.88,
+   0.8,
+   0.72
+  ],
+  "base_color_map": "Shell_Pearl_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.88,
+   0.83,
+   0.794
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.65,
+  "roughness_blender": 0.35,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 32,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Shipwreck_PaintedMetal": {
+  "base_color_rgb": [
+   0.28,
+   0.33,
+   0.32
+  ],
+  "base_color_map": "Shipwreck_PaintedMetal_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.521,
+   0.494,
+   0.455
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.6,
+  "smoothness_unity": 0.4,
+  "roughness_blender": 0.6,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 9,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Shipwreck_Rust": {
+  "base_color_rgb": [
+   0.34,
+   0.15,
+   0.07
+  ],
+  "base_color_map": "Shipwreck_Rust_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.505,
+   0.356,
+   0.268
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.7,
+  "smoothness_unity": 0.15,
+  "roughness_blender": 0.85,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 25,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Specimen_Liquid": {
+  "base_color_rgb": [
+   0.2,
+   0.8,
+   0.6
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.85,
+  "roughness_blender": 0.15,
+  "emission_rgb": [
+   0.1,
+   0.7,
+   0.5
+  ],
+  "emission_strength": 0.3,
+  "surface": "Fade/Transparent",
+  "alpha": 0.5,
+  "double_sided_recommended": true,
+  "objects_using": 7,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Starfish_Orange": {
+  "base_color_rgb": [
+   0.8,
+   0.32,
+   0.15
+  ],
+  "base_color_map": "Starfish_Orange_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.814,
+   0.508,
+   0.365
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.3,
+  "roughness_blender": 0.7,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 24,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Stone_BlueGrey": {
+  "base_color_rgb": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "base_color_map": "Stone_BlueGrey_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.512,
+   0.573,
+   0.622
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.4,
+  "roughness_blender": 0.6,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 121,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Terrain_Seabed": {
+  "base_color_rgb": [
+   0.8,
+   0.8,
+   0.8
+  ],
+  "base_color_map": "Terrain_Seabed_BaseColor_2048.png",
+  "base_map_mean_srgb": [
+   0.548,
+   0.553,
+   0.526
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 250.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.15,
+  "roughness_blender": 0.85,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 1,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Urchin_Dark": {
+  "base_color_rgb": [
+   0.12,
+   0.06,
+   0.18
+  ],
+  "base_color_map": null,
+  "base_map_mean_srgb": null,
+  "tiling": null,
+  "metallic": 0.0,
+  "smoothness_unity": 0.5,
+  "roughness_blender": 0.5,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": true,
+  "objects_using": 21,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ },
+ "Weathered_Wood": {
+  "base_color_rgb": [
+   0.3,
+   0.21,
+   0.13
+  ],
+  "base_color_map": "Weathered_Wood_BaseColor.png",
+  "base_map_mean_srgb": [
+   0.493,
+   0.427,
+   0.351
+  ],
+  "tiling": {
+   "world_meters_per_uv_unit": 2.0
+  },
+  "metallic": 0.0,
+  "smoothness_unity": 0.1,
+  "roughness_blender": 0.9,
+  "emission_rgb": null,
+  "emission_strength": 0,
+  "surface": "Opaque",
+  "alpha": 1.0,
+  "double_sided_recommended": false,
+  "objects_using": 15,
+  "normal_map": null,
+  "unity_shader_suggestion": "URP/Lit"
+ }
+}

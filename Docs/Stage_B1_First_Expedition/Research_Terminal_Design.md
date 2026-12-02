@@ -1,0 +1,5 @@
+# Research Terminal & Analyzer
+- **Terminal**: `ResearchTerminal` on `Terminal_Lab_Wall` (interaction point on the lab-side face, radius 2.2, line of sight). Not usable through the control-room wall (test B2.2).
+- E opens `ResearchPanelUI` as GameManager modal `research.terminal`: gameplay input off, cursor free. Content: OCEAN SECRETS / MARINE RESEARCH SYSTEM, Research Status (Awaiting Samples → Samples Collected → Analysis Ready), Required Specimens 5, Collected x/5, Primary Objective.
+- Close: CLOSE button (pre-selected → Enter/Space) or Esc (GameManager closes the top modal first, no pause). The first close raises `terminal.research_checked` → briefing complete. Re-opening never completes it again.
+- **Analyzer**: `ResearchAnalyzer` on `Specimen_Tank_01` (point on the lab-facing side). Deposits only while objective `ret.deposit` is open and 5 samples are held. Consumes the 5 (ids stay collected), raises `analyzer.samples_deposited`, shows "SPECIMENS RECEIVED: 5/5 / ANALYSIS READY". Later uses show status only. Analysis and power failure are not started.

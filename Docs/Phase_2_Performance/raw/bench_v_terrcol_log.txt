@@ -1,0 +1,12 @@
+overrides: loc=1,2,4,6;warm=3;sample=6;terrainColliderOff=1
+tag=v_terrcol unity=6000.6.2f1 platform=WindowsPlayer editor=False devBuild=True
+gpu=Intel(R) UHD Graphics 620 api=Direct3D11 vram=4017MB ram=8035MB cpu=Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz cores=8
+resolution=1280x720 fullscreen=Windowed quality=PC rp=PC_RPAsset
+frameTimingManagerEnabled=True
+urp: shadowDistance=50 cascades=4 shadowRes=2048 opaqueTex=True depthTex=True msaa=1 renderScale=1 hdr=True softShadows=True srpBatcher=True maxAddl=4
+quality: aniso=ForceEnable lodBias=2 pixelLights=2 vsync=0
+1_StationInterior: state=Lab/Walking/DryStation -> Lab/Walking/DryStation frames=95 avgMs=63.22 cam=(0.9, 2.8, -6.3) air=DryReady fill=0.00
+2_AirlockClosed: state=Lab/Walking/DryAirlock -> Lab/Walking/DryAirlock frames=138 avgMs=43.85 cam=(0.7, 2.8, -10.8) air=DryReady fill=0.00
+4_OpenOceanStation: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=212 avgMs=28.35 cam=(2.1, -6.4, -31.7) air=DryReady fill=0.00
+6_Cave: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=144 avgMs=41.75 cam=(-94.2, 20.2, 23.2) air=DryReady fill=0.00
+consoleErrors=0

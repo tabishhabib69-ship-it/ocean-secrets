@@ -1,0 +1,52 @@
+﻿Feature,Status,Files,Dependencies,Evidence,Remaining Work,Priority
+Player spawning,IMPLEMENTED & VERIFIED,Prefabs/Gameplay/Player.prefab; scene OceanSecrets_GameplaySystems/Player,Marker PlayerSpawn_Station (copy of coordinates),"airlock_test A1 (pos 0,0.6,-7.5)",Spawn from marker; respawn/checkpoint,P2
+Scientist walking,IMPLEMENTED & VERIFIED,Scripts/Gameplay/PlayerController.cs (UpdateWalk); Scientist_Lab_Animator,"CharacterController, PlayerInputReader, camera",airlock_test A2/B2/D4 PASS,Match walk speed to clip; jump (not planned),P2
+Running,IMPLEMENTED BUT UNVERIFIED,PlayerController.cs (runSpeed 3.4),Sprint action,playtest.txt 11-10 (old build) 3.40 m/s,Re-verify on current build,P1
+Diver walking (incl. underwater),IMPLEMENTED & VERIFIED,PlayerController.cs; Survivalist_Diver_Animator (Walk Locomotion),"WaterEnvironment, animator","airlock_test B3,B5,C1 PASS",Dedicated heavy-gear walk animation,P3
+Swimming,IMPLEMENTED & VERIFIED,PlayerController.cs (UpdateSwim); Survivalist_Diver_Animator (Swim Locomotion),"Water surface, input",airlock_test chamber/ocean swim PASS,Visual verification; surfacing design,P2
+Ascend / descend,IMPLEMENTED & VERIFIED,"PlayerController.cs; Ascend=Space, Descend=LeftCtrl",Input,airlock_test dy=+6.0,Device confirmation,P1
+Walk/Swim toggle (G),IMPLEMENTED & VERIFIED (hook),PlayerController.ToggleMovement; PlayerInputReader (ToggleMovement action),"Input asset, WaterEnvironment",airlock_test G PASS x5 rules,Confirm real G keypress,P1
+Suit switching (appearance),IMPLEMENTED & VERIFIED,AirlockSuitStation.cs; PlayerController.TrySetAppearance,AirlockController state,airlock_test x3 cycles,Add in-chamber position check (B-05),P1
+Scientist->Diver flow,IMPLEMENTED & VERIFIED,AirlockController/Panel/Door/SuitStation,all airlock scripts,airlock_test cycles 1-3,Manual keyboard pass,P1
+Diver->Scientist flow,IMPLEMENTED & VERIFIED,same,same,airlock_test D1-D4 x3,Manual keyboard pass,P1
+Seabed clearance,IMPLEMENTED & VERIFIED,PlayerController.ApplySeabedClearance,Physics casts,airlock_test 1.50-1.52 m,Cave/overhang tuning,P2
+Ceiling collision guard,IMPLEMENTED BUT UNVERIFIED,PlayerController.ApplySeabedClearance,Raycast up,no explicit assertion,Add test in low-ceiling area,P2
+Camera follow,IMPLEMENTED BUT UNVERIFIED,Scripts/Gameplay/ThirdPersonCamera.cs,PlayerController,camDist logged on old build only,Visual/jitter/collision test,P1
+Mouse look / cursor lock,IMPLEMENTED BUT UNVERIFIED,ThirdPersonCamera.cs; Look action,Input,cursor Locked logged 11-10,Manual test; sensitivity setting UI,P1
+CharacterController,IMPLEMENTED & VERIFIED,"Player.prefab (walk 1.9x0.3, swim 0.8x0.36)",Physics,airlock_test blocking doors,-,P3
+Input System (device path),IMPLEMENTED; device path UNKNOWN on current build,PlayerInputReader.cs; Settings/OceanSecrets_Gameplay.inputactions,B-01,playtest.txt 11-10 (device) vs hooks 11-11,Re-verify; fix domain reload,P0
+Interaction system,IMPLEMENTED & VERIFIED,Interactable.cs; PlayerInteractor.cs; GameplayEvents.cs,HUD,airlock_test prompts/panels,LOS/facing check (B-05/B-07),P1
+Test console interaction,IMPLEMENTED BUT UNVERIFIED,ConsoleInteractable.cs; scene TestInteraction_MainConsole,Interactable,not in current test,Replace with real power console mission,P2
+Airlock doors,IMPLEMENTED & VERIFIED,AirlockDoor.cs on Door_Airlock_Inner/Door_MainEntrance,Mesh colliders,airlock_test: obstruction refused; 0 trapped frames,Opening-side occupancy (B-20),P1
+Airlock state machine,IMPLEMENTED & VERIFIED,AirlockController.cs,"doors, zones",violations=0 x3 cycles,Null guards (B-09),P1
+Flooding / draining (logic),IMPLEMENTED & VERIFIED,AirlockController.cs,-,"fill 0.59 mid-flood, 1.00, 0.41 drain",-,P2
+Water visual in chamber,IMPLEMENTED BUT UNVERIFIED,Airlock_WaterVolume; Materials/Gameplay/Airlock_Water.mat,AirlockController.UpdateWater,no Play Mode screenshot,Visual pass,P1
+Chamber underwater atmosphere switch,IMPLEMENTED BUT UNVERIFIED,AirlockController.SyncZones; EnvironmentZone,UnderwaterAtmosphereController,none,Visual pass,P2
+Dry/wet zones,IMPLEMENTED & VERIFIED,WaterEnvironment.cs; EnvironmentZone.cs,zones,airlock_test env classification,Remove dead tag triggers (B-06),P2
+Ocean water surface/fog,IMPLEMENTED BUT UNVERIFIED (this audit),Shaders/OceanSecrets_WaterSurface.shader; UnderwaterAtmosphereController.cs,URP volumes,built in earlier phases,Performance check,P2
+Collision boundaries,PARTIALLY IMPLEMENTED,714 MeshColliders + 30 BoxColliders; COL_Terrain_LowPoly,-,station sealed (tests); remote zones never walked,Walk test all zones; remove duplicate terrain collider (B-04),P1
+HUD,IMPLEMENTED (partial verification),GameplayHUD.cs; scene canvas (6 TMP texts),GameplayEvents,messages read by test,Layout check; oxygen/health/objective widgets,P1
+Pause / menu,PARTIALLY IMPLEMENTED,ThirdPersonCamera.cs (Esc frees cursor only),-,code,Real pause/main menu/settings,P2
+Mission system,NOT IMPLEMENTED,(markers only: OceanSecrets_Markers/Markers_mission),-,no script,Design + implement,P1
+Research samples,NOT IMPLEMENTED (placeholders),Gameplay/Sample_01..05.fbx instances,-,no script/collider,Pickup logic,P1
+Repair parts,NOT IMPLEMENTED (placeholders),Gameplay/RepairPart_01..03.fbx,-,no script,Pickup + mission use,P1
+Oxygen system,NOT IMPLEMENTED,"(markers OxygenRefill_*, tank FBX)",-,no script,Drain/refill + HUD,P1
+Health / damage,NOT IMPLEMENTED,-,-,none,Health component + death,P1
+Shark AI,NOT IMPLEMENTED,Gameplay/Shark_Hazard_Master.fbx; SharkPatrol_* markers,-,static mesh,AI + animation,P2
+Hazards,NOT IMPLEMENTED,PressureHazard_Assets.fbx; PressureHazard_* markers,-,no script,Hazard logic,P2
+Inventory,NOT IMPLEMENTED,-,-,none,Minimal inventory,P1
+Save / load,NOT IMPLEMENTED,-,-,none,Save system,P2
+Audio,NOT IMPLEMENTED,"Audio/Music, Audio/SFX (empty)",-,0 audio files,Ambience/SFX/music,P2
+Win / lose,NOT IMPLEMENTED,-,-,none,End conditions,P1
+Marine life animation,NOT IMPLEMENTED,Models/MarineLife/Marine_Life.fbx,-,static,Optional ambient animation,P3
+Showcase camera tour,IMPLEMENTED & VERIFIED (earlier sessions; not re-run),Scripts/CameraTour/*; OceanSecrets_Showcase.unity,-,Showcase scene intact (11-09),Remove from Gameplay scene (B-18),P3
+Animation clips (10),IMPLEMENTED; visual UNVERIFIED in Play,Animations/Imported/*.fbx (Humanoid),Controllers,"clip query: all Humanoid, loops set",Retime/speed scale (B-11),P3
+Turn-in-place animations,IMPLEMENTED (unused),Scientist_TurnLeft/Right.fbx; Scientist_Lab_Animator states,-,no code sets the triggers,Wire or remove,P3
+Survivalist Scientist character,IMPLEMENTED & VERIFIED (import/avatar); visual polish pending,Characters/Survivalist/Models/Survivalist_Scientist.fbx; prefab,Humanoid avatar valid,"Unity query: 14,780 tris, 61 bones",Textured clothing,P3
+Survivalist Diver character,IMPLEMENTED & VERIFIED (import/avatar); visual polish pending,Survivalist_Diver.fbx; prefab,avatar valid,"19,355 tris, 18 meshes","Texturing, mask glass check",P3
+Legacy characters,LEGACY / UNUSED,Characters/Models/Scientist_*.fbx; prefabs; Scientist_Diver_Animator,-,not referenced by Gameplay scene,Archive or delete (owner decision),P3
+Environment art (station/reef/cave/wreck/industrial),IMPLEMENTED,Models/*; Gameplay scene EnvironmentRoot,-,"329k tris, 94 materials","Dressing, LOD, optimisation",P2
+Lighting,IMPLEMENTED; perf UNKNOWN,OceanSecrets_Lighting (30 point lights); Ocean_Sunlight,URP,MEASURED lights,Reduce/bake,P1
+Build configuration,BROKEN for shipping,ProjectSettings/EditorBuildSettings.asset,-,only SampleScene,Add Gameplay scene (owner decision),P1
+Automated tests,PARTIALLY IMPLEMENTED,Scripts/Gameplay/PlaytestRunner.cs,-,airlock_test.txt,Move to Test Framework,P2
+Documentation,OUTDATED -> refreshed by this audit,OCEAN_SECRETS_HANDOVER.md; Docs/Project_Audit/*,-,handover dated 11-09,Keep updated,P3

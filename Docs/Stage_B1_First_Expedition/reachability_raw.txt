@@ -1,0 +1,32 @@
+STAGE B1 REACHABILITY (diver capsule r=0.36 m + 0.06 margin, free-space BFS with 6-neighbour capsule sweeps; edit-mode physics)
+Pickup reach = CollectiblePickup.radius - 0.2 m measured from the interactor origin (~capsule centre), line of sight required.
+gate start (0.00, 2.50, -24.00) free=True
+sample.shipwreck (Sample_03) target=(85.48, 1.66, -9.07) groundBelow=4.31 insideGeometry=False
+   seg1 gate->Shipwreck_Entrance_Marker: PATH 104 m nodes=15210
+   seg2 Shipwreck_Entrance_Marker->item (0.5 m grid): PATH 18 m, approach (83.05, 3.03, -8.82) nodes=24508
+   RESULT: GEOMETRIC PATH FOUND
+sample.cave (Sample_02) target=(-105.00, 16.52, 14.80) groundBelow=16.21 insideGeometry=False
+   seg1 gate->Cave_Entrance_Marker: PATH 120 m nodes=37442
+   seg2 Cave_Entrance_Marker->item (0.5 m grid): PATH 63 m, approach (-103.25, 16.77, 17.05) nodes=48147
+   RESULT: GEOMETRIC PATH FOUND
+part.cave (RepairPart_03) target=(-100.50, 16.44, 29.01) groundBelow=16.21 insideGeometry=False
+   seg1 gate->Cave_Entrance_Marker: PATH 120 m nodes=37442
+   seg2 Cave_Entrance_Marker->item (0.5 m grid): PATH 45 m, approach (-97.75, 16.69, 29.25) nodes=33604
+   RESULT: GEOMETRIC PATH FOUND
+part.shipwreck (RepairPart_02) target=(86.20, -1.35, -16.22) groundBelow=-1.60 insideGeometry=False
+   seg1 gate->Shipwreck_Entrance_Marker: PATH 104 m nodes=15210
+   seg2 Shipwreck_Entrance_Marker->item (0.5 m grid): PATH 24 m, approach (83.55, -0.10, -16.47) nodes=36884
+   RESULT: GEOMETRIC PATH FOUND
+sample.openocean (Sample_05) target=(-52.00, 2.01, -50.00) groundBelow=1.68 insideGeometry=False
+   gate->item (1.0 m grid): PATH 75 m, approach (-50.50, 2.51, -47.50) nodes=29891
+   RESULT: GEOMETRIC PATH FOUND
+sample.reef (Sample_01) target=(-7.25, 2.38, 78.70) groundBelow=2.38 insideGeometry=True
+   gate->item (1.0 m grid): PATH 114 m, approach (-6.75, 3.88, 76.50) nodes=34575
+   RESULT: GEOMETRIC PATH FOUND
+sample.seabed (Sample_04) target=(48.00, -0.11, -48.00) groundBelow=-0.43 insideGeometry=False
+   gate->item (1.0 m grid): PATH 70 m, approach (47.50, 1.39, -45.50) nodes=32256
+   RESULT: GEOMETRIC PATH FOUND
+part.industrial (RepairPart_01) target=(7.40, 2.45, -92.40) groundBelow=2.03 insideGeometry=False
+   seg1 gate->Industrial_Entrance_Marker: PATH 47 m nodes=3695
+   seg2 Industrial_Entrance_Marker->item (0.5 m grid): PATH 25 m, approach (5.75, 2.86, -90.15) nodes=42343
+   RESULT: GEOMETRIC PATH FOUND

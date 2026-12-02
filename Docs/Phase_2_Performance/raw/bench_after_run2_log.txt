@@ -1,0 +1,16 @@
+overrides: warm=4;sample=10
+tag=after_run2 unity=6000.6.2f1 platform=WindowsPlayer editor=False devBuild=True
+gpu=Intel(R) UHD Graphics 620 api=Direct3D11 vram=4017MB ram=8035MB cpu=Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz cores=8
+resolution=1280x720 fullscreen=Windowed quality=PC_Optimized rp=PC_Optimized_RPAsset
+frameTimingManagerEnabled=True
+urp: shadowDistance=50 cascades=4 shadowRes=1024 opaqueTex=True depthTex=True msaa=1 renderScale=1 hdr=True softShadows=True srpBatcher=True maxAddl=8
+quality: aniso=ForceEnable lodBias=2 pixelLights=2 vsync=0
+1_StationInterior: state=Lab/Walking/DryStation -> Lab/Walking/DryStation frames=287 avgMs=34.88 cam=(0.0, 2.8, -9.1) air=DryReady fill=0.00
+2_AirlockClosed: state=Lab/Walking/DryAirlock -> Lab/Walking/DryAirlock frames=381 avgMs=26.26 cam=(0.0, 2.8, -12.3) air=DryReady fill=0.00
+3_AirlockFlooding: state=Diver/Walking/DryAirlock -> Diver/Walking/FloodedAirlock frames=329 avgMs=30.41 cam=(0.0, 2.8, -12.3) air=WetReady fill=1.00
+4_OpenOceanStation: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=310 avgMs=32.29 cam=(0.0, 3.2, -29.5) air=WetReady fill=1.00
+5_CoralReef: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=618 avgMs=16.19 cam=(-7.3, 5.5, 75.2) air=WetReady fill=1.00
+6_Cave: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=309 avgMs=32.38 cam=(-98.0, 19.4, 20.5) air=WetReady fill=1.00
+7_Shipwreck: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=573 avgMs=17.46 cam=(75.3, 1.8, 1.8) air=WetReady fill=1.00
+8_Industrial: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=665 avgMs=15.05 cam=(0.0, 2.9, -68.5) air=WetReady fill=1.00
+consoleErrors=0

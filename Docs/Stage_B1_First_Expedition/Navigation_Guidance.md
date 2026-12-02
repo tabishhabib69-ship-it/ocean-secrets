@@ -1,0 +1,4 @@
+# Navigation Guidance (temporary; reusable by Stage B3)
+- `ObjectiveGuidance` (refreshes at 4 Hz and on objective change): takes the current objective's marker ids, skips collected locations, picks the nearest by `RouteDistance`, then `GuidancePoint`. Cave, shipwreck and industrial targets route to their entrance waypoint first. Exposes Target, Waypoint, RouteDistance and Bearing.
+- `GuidanceIndicatorUI`: top panel (350×54, between the mission panel and notifications) showing "NEAREST SAMPLE" / name + metres (+ "via Cave Entrance") and a rotating arrow. Text is rebuilt only when it changes.
+- Verified: nearest-target choice matches an independent calculation for all 5 pickups; the cave sample routes via Cave_Entrance_Marker; guidance retargets after each pickup and points to the station entrance after 5/5. No cameras or render textures.

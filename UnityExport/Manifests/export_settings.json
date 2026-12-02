@@ -1,0 +1,29 @@
+{
+ "operator": "bpy.ops.export_scene.fbx",
+ "format": "FBX binary 7.4",
+ "object_types": [
+  "MESH"
+ ],
+ "use_selection": true,
+ "global_scale": 1.0,
+ "apply_unit_scale": true,
+ "apply_scale_options": "FBX_SCALE_ALL",
+ "axis_forward": "-Z",
+ "axis_up": "Y",
+ "bake_space_transform": true,
+ "mesh_smooth_type": "FACE",
+ "use_tspace": false,
+ "use_triangles": false,
+ "use_mesh_modifiers": true,
+ "colors_type": "NONE",
+ "path_mode": "STRIP",
+ "embed_textures": false,
+ "bake_anim": false,
+ "add_leaf_bones": false,
+ "cameras": "not exported",
+ "lights": "not exported",
+ "empties": "not exported (see marker_manifest.json)",
+ "custom_props": "True for GameplayAssets files, False otherwise",
+ "uv_maps": "exported",
+ "normals": "exported"
+}

@@ -1,0 +1,2594 @@
+{
+ "count": 50,
+ "coordinate_conversion": "same as placement_manifest.json",
+ "markers": [
+  {
+   "name": "Anchor_Cave_West",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 5.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -85.0,
+     0.0,
+     14.2338
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -85.0,
+     14.2338,
+     0.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Anchor_CoralReef_North",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 5.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     85.0,
+     2.6511
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     2.6511,
+     85.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Anchor_Industrial_South",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 5.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     -85.0,
+     -1.0257
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     -1.0257,
+     -85.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Anchor_Shipwreck_East",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 5.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     85.0,
+     0.0,
+     -1.996
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     85.0,
+     -1.996,
+     0.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Cave_CentralChamber_Marker",
+   "category": "other",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.2,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -98.0,
+     24.0,
+     16.8103
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -98.0,
+     16.8103,
+     24.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Cave_Entrance_Marker",
+   "category": "entrance_exit",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -58.0,
+     26.0,
+     16.6103
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     -180.0
+    ],
+    "rotation_quat_wxyz": [
+     0.0,
+     -0.0,
+     -0.0,
+     -1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -58.0,
+     16.6103,
+     26.0
+    ],
+    "rotation_quat_xyzw": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Cave_OxygenTankSpawn",
+   "category": "oxygen",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -91.5,
+     37.0,
+     16.8103
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -91.5,
+     16.8103,
+     37.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Cave_RepairPartSpawn",
+   "category": "repair_part_spawn",
+   "blender_collection": "30_Gameplay_RepairParts",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.4,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -100.5,
+     29.0,
+     16.7103
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -100.5,
+     16.7103,
+     29.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "spawn_for": "RepairPart_03"
+   }
+  },
+  {
+   "name": "Cave_SampleSpawn",
+   "category": "sample_spawn",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -105.0,
+     14.8,
+     16.8103
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -105.0,
+     16.8103,
+     14.8
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Generator_Repaired_Visual",
+   "category": "other",
+   "blender_collection": "35_Gameplay_GeneratorStates",
+   "parent": null,
+   "display": "CUBE",
+   "display_size": 1.0,
+   "hidden_in_blender": true,
+   "blender": {
+    "position_m": [
+     -8.0,
+     11.0,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     -180.0
+    ],
+    "rotation_quat_wxyz": [
+     0.0,
+     -0.0,
+     -0.0,
+     -1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -8.0,
+     0.5,
+     11.0
+    ],
+    "rotation_quat_xyzw": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "state": "repaired",
+    "pairs_with": "Generator_Broken",
+    "note": "hidden by default; enable in Unity after repair"
+   }
+  },
+  {
+   "name": "Industrial_Entrance_Marker",
+   "category": "entrance_exit",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     -72.0,
+     0.1114
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     0.1114,
+     -72.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Industrial_HazardMarker",
+   "category": "hazard",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "CUBE",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     14.5,
+     -83.0,
+     -0.6283
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     14.5,
+     -0.6283,
+     -83.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Industrial_OxygenTankSpawn",
+   "category": "oxygen",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -12.0,
+     -76.0,
+     -0.2155
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -12.0,
+     -0.2155,
+     -76.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Industrial_RepairPartSpawn",
+   "category": "repair_part_spawn",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     6.2,
+     -93.5,
+     2.8
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     6.2,
+     2.8,
+     -93.5
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Mission01_PowerConsole",
+   "category": "mission",
+   "blender_collection": "12_Station_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.8,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -5.4,
+     3.3,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     90.0
+    ],
+    "rotation_quat_wxyz": [
+     0.70711,
+     0.0,
+     0.0,
+     0.70711
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -5.4,
+     0.5,
+     3.3
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.70711,
+     -0.0,
+     0.70711
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Mission02_Completion",
+   "category": "mission",
+   "blender_collection": "34_Gameplay_MissionMarkers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     5.0,
+     -27.0,
+     0.3048
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     5.0,
+     0.3048,
+     -27.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "level": 2,
+    "role": "completion",
+    "note": "return to the station dock after the 5th sample"
+   }
+  },
+  {
+   "name": "Mission02_Start",
+   "category": "mission",
+   "blender_collection": "34_Gameplay_MissionMarkers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     -26.0,
+     0.3033
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     0.3033,
+     -26.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "level": 2,
+    "role": "start",
+    "note": "just outside the main entrance"
+   }
+  },
+  {
+   "name": "Mission03_Generator",
+   "category": "mission",
+   "blender_collection": "12_Station_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -8.0,
+     8.6,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -8.0,
+     0.5,
+     8.6
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "MissionFinal_Completion",
+   "category": "mission",
+   "blender_collection": "34_Gameplay_MissionMarkers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     4.5,
+     0.5,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     4.5,
+     0.5,
+     0.5
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "level": "final",
+    "role": "completion",
+    "note": "control room, east side"
+   }
+  },
+  {
+   "name": "MissionFinal_Start",
+   "category": "mission",
+   "blender_collection": "34_Gameplay_MissionMarkers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     -3.2,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     0.5,
+     -3.2
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "level": "final",
+    "role": "start",
+    "note": "control room"
+   }
+  },
+  {
+   "name": "OpenOcean_SampleSpawn",
+   "category": "sample_spawn",
+   "blender_collection": "29_Gameplay_ResearchSamples",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.4,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -52.0,
+     -50.0,
+     2.1087
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -52.0,
+     2.1087,
+     -50.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "spawn_for": "Sample_05"
+   }
+  },
+  {
+   "name": "OpenSeabed_SampleSpawn",
+   "category": "sample_spawn",
+   "blender_collection": "29_Gameplay_ResearchSamples",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.4,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     48.0,
+     -48.0,
+     0.0616
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     48.0,
+     0.0616,
+     -48.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "spawn_for": "Sample_04"
+   }
+  },
+  {
+   "name": "OxygenRefill_01",
+   "category": "oxygen",
+   "blender_collection": "31_Gameplay_OxygenTanks",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -38.0,
+     -38.5,
+     1.4583
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -38.0,
+     1.4583,
+     -38.5
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "area": "open seabed",
+    "tank_object": "OxygenTank_Portable_01"
+   }
+  },
+  {
+   "name": "OxygenRefill_02",
+   "category": "oxygen",
+   "blender_collection": "31_Gameplay_OxygenTanks",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     12.5,
+     72.5981,
+     3.2011
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     12.5,
+     3.2011,
+     72.5981
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "area": "coral reef",
+    "tank_object": "OxygenTank_Portable_02"
+   }
+  },
+  {
+   "name": "OxygenRefill_03",
+   "category": "oxygen",
+   "blender_collection": "31_Gameplay_OxygenTanks",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -42.5,
+     31.0,
+     1.752
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -42.5,
+     1.752,
+     31.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "area": "near underwater cave",
+    "tank_object": "OxygenTank_Portable_03"
+   }
+  },
+  {
+   "name": "OxygenRefill_04",
+   "category": "oxygen",
+   "blender_collection": "31_Gameplay_OxygenTanks",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     73.5,
+     -14.0,
+     -0.7369
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     73.5,
+     -0.7369,
+     -14.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "area": "near shipwreck",
+    "tank_object": "OxygenTank_Portable_04"
+   }
+  },
+  {
+   "name": "OxygenRefill_05",
+   "category": "oxygen",
+   "blender_collection": "31_Gameplay_OxygenTanks",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -10.5,
+     -74.0,
+     -0.3065
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -10.5,
+     -0.3065,
+     -74.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "area": "industrial repair zone",
+    "tank_object": "OxygenTank_Portable_05"
+   }
+  },
+  {
+   "name": "OxygenRefill_Station",
+   "category": "oxygen",
+   "blender_collection": "12_Station_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.8,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     14.8,
+     2.8,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     -90.0
+    ],
+    "rotation_quat_wxyz": [
+     0.70711,
+     -0.0,
+     -0.0,
+     -0.70711
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     14.8,
+     0.5,
+     2.8
+    ],
+    "rotation_quat_xyzw": [
+     0.0,
+     0.70711,
+     0.0,
+     0.70711
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "PlayerSpawn_Station",
+   "category": "player_spawn",
+   "blender_collection": "12_Station_Gameplay_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     -7.5,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     0.5,
+     -7.5
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "PressureHazard_01",
+   "category": "pressure_hazard",
+   "blender_collection": "33_Gameplay_PressureHazards",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 6.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     34.0,
+     -90.0,
+     -0.19
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     34.0,
+     -0.19,
+     -90.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "hazard": "pressure_zone",
+    "radius_hint_m": 6.0,
+    "area": "east of the industrial zone"
+   }
+  },
+  {
+   "name": "PressureHazard_02",
+   "category": "pressure_hazard",
+   "blender_collection": "33_Gameplay_PressureHazards",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 6.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     98.0,
+     -30.0,
+     -0.8644
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     98.0,
+     -0.8644,
+     -30.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "hazard": "pressure_zone",
+    "radius_hint_m": 6.0,
+    "area": "deep shipwreck basin"
+   }
+  },
+  {
+   "name": "PressureHazard_03",
+   "category": "pressure_hazard",
+   "blender_collection": "33_Gameplay_PressureHazards",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 6.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -38.0,
+     -92.0,
+     0.4634
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -38.0,
+     0.4634,
+     -92.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "hazard": "pressure_zone",
+    "radius_hint_m": 6.0,
+    "area": "west of the industrial zone"
+   }
+  },
+  {
+   "name": "Reef_SampleSpawn",
+   "category": "sample_spawn",
+   "blender_collection": "29_Gameplay_ResearchSamples",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.4,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -7.25,
+     78.701,
+     2.5376
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -7.25,
+     2.5376,
+     78.701
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "spawn_for": "Sample_01"
+   }
+  },
+  {
+   "name": "ResearchStation_Area_50x50",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "CUBE",
+   "display_size": 25.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     0.02
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     0.02,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "ResearchStation_Location",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "PLAIN_AXES",
+   "display_size": 6.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "SharkPatrol_01",
+   "category": "shark_patrol",
+   "blender_collection": "32_Gameplay_SharkHazards",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -58.0,
+     -55.0,
+     13.0508
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -58.0,
+     13.0508,
+     -55.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "patrol_order": 1,
+    "clearance_above_terrain_m": 4.5
+   }
+  },
+  {
+   "name": "SharkPatrol_02",
+   "category": "shark_patrol",
+   "blender_collection": "32_Gameplay_SharkHazards",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     58.0,
+     -55.0,
+     4.957
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     58.0,
+     4.957,
+     -55.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "patrol_order": 2,
+    "clearance_above_terrain_m": 4.5
+   }
+  },
+  {
+   "name": "SharkPatrol_03",
+   "category": "shark_patrol",
+   "blender_collection": "32_Gameplay_SharkHazards",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     62.0,
+     40.0,
+     5.6374
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     62.0,
+     5.6374,
+     40.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "patrol_order": 3,
+    "clearance_above_terrain_m": 4.5
+   }
+  },
+  {
+   "name": "SharkPatrol_04",
+   "category": "shark_patrol",
+   "blender_collection": "32_Gameplay_SharkHazards",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -62.0,
+     62.0,
+     8.6519
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -62.0,
+     8.6519,
+     62.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "custom_props": {
+    "patrol_order": 4,
+    "clearance_above_terrain_m": 4.5
+   }
+  },
+  {
+   "name": "Shipwreck_CargoArea_Marker",
+   "category": "other",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 1.2,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     87.7298,
+     4.702,
+     -0.881
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     0.0,
+     -14.324
+    ],
+    "rotation_quat_wxyz": [
+     0.9922,
+     0.0,
+     0.0,
+     -0.12467
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     87.7298,
+     -0.881,
+     4.702
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     0.12467,
+     -0.0,
+     0.9922
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Shipwreck_Entrance_Marker",
+   "category": "entrance_exit",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     78.7989,
+     1.8347,
+     -0.2185
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     -104.324
+    ],
+    "rotation_quat_wxyz": [
+     0.61343,
+     -0.0,
+     -0.0,
+     -0.78975
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     78.7989,
+     -0.2185,
+     1.8347
+    ],
+    "rotation_quat_xyzw": [
+     0.0,
+     0.78975,
+     0.0,
+     0.61343
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Shipwreck_RepairPartSpawn",
+   "category": "repair_part_spawn",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     85.4473,
+     -15.6152,
+     -0.8854
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     0.0,
+     -14.324
+    ],
+    "rotation_quat_wxyz": [
+     0.9922,
+     0.0,
+     0.0,
+     -0.12467
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     85.4473,
+     -0.8854,
+     -15.6152
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     0.12467,
+     -0.0,
+     0.9922
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Shipwreck_Root",
+   "category": "other",
+   "blender_collection": "22_Shipwreck_Exterior",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 4.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     88.0,
+     0.0,
+     -4.1573
+    ],
+    "rotation_euler_deg_XYZ": [
+     4.011,
+     9.74,
+     -14.324
+    ],
+    "rotation_quat_wxyz": [
+     0.98764,
+     0.04517,
+     0.07984,
+     -0.1271
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     88.0,
+     -4.1573,
+     0.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.04517,
+     0.1271,
+     -0.07984,
+     0.98764
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Shipwreck_SampleSpawn",
+   "category": "sample_spawn",
+   "blender_collection": "28_Phase4_Gameplay_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 0.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     85.4831,
+     -9.0726,
+     2.9873
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     0.0,
+     -14.324
+    ],
+    "rotation_quat_wxyz": [
+     0.9922,
+     0.0,
+     0.0,
+     -0.12467
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     85.4831,
+     2.9873,
+     -9.0726
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     0.12467,
+     -0.0,
+     0.9922
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "StationEntrance_Marker",
+   "category": "entrance_exit",
+   "blender_collection": "12_Station_Gameplay_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     -20.5,
+     0.33
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     0.33,
+     -20.5
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "StationExit_Marker",
+   "category": "entrance_exit",
+   "blender_collection": "12_Station_Gameplay_Markers",
+   "parent": null,
+   "display": "ARROWS",
+   "display_size": 1.5,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -8.0,
+     18.8,
+     0.5
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -8.0,
+     0.5,
+     18.8
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Zone_Cave_West",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 25.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     -85.0,
+     0.0,
+     14.2338
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     -85.0,
+     14.2338,
+     0.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Zone_CoralReef_North",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 25.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     85.0,
+     2.6511
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     2.6511,
+     85.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Zone_Industrial_South",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 25.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     0.0,
+     -85.0,
+     -1.0257
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     0.0,
+     -1.0257,
+     -85.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "name": "Zone_Shipwreck_East",
+   "category": "zone",
+   "blender_collection": "04_Zone_Markers",
+   "parent": null,
+   "display": "SPHERE",
+   "display_size": 25.0,
+   "hidden_in_blender": false,
+   "blender": {
+    "position_m": [
+     85.0,
+     0.0,
+     -1.996
+    ],
+    "rotation_euler_deg_XYZ": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "rotation_quat_wxyz": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "unity": {
+    "position": [
+     85.0,
+     -1.996,
+     0.0
+    ],
+    "rotation_quat_xyzw": [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ ]
+}

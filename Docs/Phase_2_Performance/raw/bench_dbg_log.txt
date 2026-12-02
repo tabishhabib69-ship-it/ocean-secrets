@@ -1,0 +1,10 @@
+overrides: loc=1,4;warm=2;sample=4
+tag=dbg unity=6000.6.2f1 platform=WindowsEditor editor=True devBuild=True
+gpu=Intel(R) UHD Graphics 620 api=Direct3D11 vram=4017MB ram=8035MB cpu=Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz cores=8
+resolution=731x288 fullscreen=Windowed quality=PC rp=PC_RPAsset
+frameTimingManagerEnabled=True
+urp: shadowDistance=50 cascades=4 shadowRes=2048 opaqueTex=True depthTex=True msaa=1 renderScale=1 hdr=True softShadows=True srpBatcher=True maxAddl=4
+quality: aniso=ForceEnable lodBias=2 pixelLights=2 vsync=0
+1_StationInterior: state=Lab/Walking/DryStation -> Lab/Walking/DryStation frames=81 avgMs=49.74 cam=(0.0, 2.8, -9.1) air=DryReady fill=0.00
+4_OpenOceanStation: state=Diver/Swimming/OpenOcean -> Diver/Swimming/OpenOcean frames=95 avgMs=42.44 cam=(0.0, 3.2, -29.5) air=DryReady fill=0.00
+consoleErrors=0

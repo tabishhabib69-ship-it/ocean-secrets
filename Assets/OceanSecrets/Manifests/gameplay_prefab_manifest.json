@@ -1,0 +1,359 @@
+{
+ "note": "Gameplay FBX files keep their placed world transform. Create prefabs, then use marker_manifest/placement_manifest for positions. Generator_Repaired_Visual must start INACTIVE; Generator_Broken starts active.",
+ "assets": [
+  {
+   "fbx": "GameplayAssets/Sample_01.fbx",
+   "objects": [
+    "Sample_01"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "Sample_01": [
+     -7.25,
+     78.701,
+     2.048
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/Sample_02.fbx",
+   "objects": [
+    "Sample_02"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "Sample_02": [
+     -105.0,
+     14.8,
+     16.22
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/Sample_03.fbx",
+   "objects": [
+    "Sample_03"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "Sample_03": [
+     85.483,
+     -9.073,
+     1.37
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/Sample_04.fbx",
+   "objects": [
+    "Sample_04"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "Sample_04": [
+     48.0,
+     -48.0,
+     -0.428
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/Sample_05.fbx",
+   "objects": [
+    "Sample_05"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "Sample_05": [
+     -52.0,
+     -50.0,
+     1.619
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/RepairPart_01.fbx",
+   "objects": [
+    "RepairPart_01"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "RepairPart_01": [
+     7.4,
+     -92.4,
+     2.04
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/RepairPart_02.fbx",
+   "objects": [
+    "RepairPart_02"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "RepairPart_02": [
+     86.203,
+     -16.22,
+     -1.589
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/RepairPart_03.fbx",
+   "objects": [
+    "RepairPart_03"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "RepairPart_03": [
+     -100.5,
+     29.0,
+     16.22
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger)",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/OxygenTank_Portable_Master.fbx",
+   "objects": [
+    "OxygenTank_Portable_Master"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "OxygenTank_Portable_Master": [
+     140.0,
+     10.0,
+     0.0
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger) for refill; BoxCollider for body",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/OxygenTank_Portable_Instances.fbx",
+   "objects": [
+    "OxygenTank_Portable_01",
+    "OxygenTank_Portable_02",
+    "OxygenTank_Portable_03",
+    "OxygenTank_Portable_04",
+    "OxygenTank_Portable_05"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "OxygenTank_Portable_01": [
+     -38.0,
+     -38.5,
+     0.768
+    ],
+    "OxygenTank_Portable_02": [
+     12.5,
+     72.598,
+     2.511
+    ],
+    "OxygenTank_Portable_03": [
+     -42.5,
+     31.0,
+     1.062
+    ],
+    "OxygenTank_Portable_04": [
+     73.5,
+     -14.0,
+     -1.427
+    ],
+    "OxygenTank_Portable_05": [
+     -10.5,
+     -74.0,
+     -0.997
+    ]
+   },
+   "recommended_collider": "SphereCollider (isTrigger) for refill; BoxCollider for body",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/Shark_Hazard_Master.fbx",
+   "objects": [
+    "Shark_Hazard_Master",
+    "Shark_Eye_L",
+    "Shark_Eye_R",
+    "Shark_Fin_Dorsal",
+    "Shark_Fin_Pectoral_L",
+    "Shark_Fin_Pectoral_R",
+    "Shark_Fin_Pelvic",
+    "Shark_Jaw_Lower",
+    "Shark_Tail"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "Shark_Hazard_Master": [
+     140.0,
+     -25.0,
+     1.0
+    ],
+    "Shark_Eye_L": [
+     -0.15,
+     1.42,
+     0.07
+    ],
+    "Shark_Eye_R": [
+     0.15,
+     1.42,
+     0.07
+    ],
+    "Shark_Fin_Dorsal": [
+     0.0,
+     0.15,
+     0.26
+    ],
+    "Shark_Fin_Pectoral_L": [
+     -0.2,
+     0.55,
+     -0.16
+    ],
+    "Shark_Fin_Pectoral_R": [
+     0.2,
+     0.55,
+     -0.16
+    ]
+   },
+   "recommended_collider": "CapsuleCollider (isTrigger) on body; no collider on fins/eyes",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/Generator_Broken.fbx",
+   "objects": [
+    "Generator_Broken"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "Generator_Broken": [
+     -8.0,
+     11.0,
+     0.5
+    ]
+   },
+   "recommended_collider": "BoxCollider + trigger zone for repair interaction",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/Generator_Repaired_Visual.fbx",
+   "objects": [
+    "Generator_Repaired_Body",
+    "Generator_Repaired_Cables",
+    "Generator_Repaired_Indicators",
+    "Generator_Repaired_Modules"
+   ],
+   "initially_active": false,
+   "world_positions_blender": {
+    "Generator_Repaired_Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Generator_Repaired_Cables": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Generator_Repaired_Indicators": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Generator_Repaired_Modules": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "recommended_collider": "No collider needed until activated; keep inactive initially",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/PowerActivationConsole.fbx",
+   "objects": [
+    "PowerActivationConsole"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "PowerActivationConsole": [
+     -6.9,
+     3.3,
+     0.5
+    ]
+   },
+   "recommended_collider": "BoxCollider + trigger for interaction",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  },
+  {
+   "fbx": "GameplayAssets/PressureHazard_Assets.fbx",
+   "objects": [
+    "PressureHazard_01_Buoy",
+    "PressureHazard_01_Pipe",
+    "PressureHazard_01_Sign_A",
+    "PressureHazard_01_Sign_B",
+    "PressureHazard_01_Sign_C",
+    "PressureHazard_02_Buoy",
+    "PressureHazard_02_Pipe",
+    "PressureHazard_02_Sign_A",
+    "PressureHazard_02_Sign_B",
+    "PressureHazard_02_Sign_C",
+    "PressureHazard_03_Buoy",
+    "PressureHazard_03_Pipe",
+    "PressureHazard_03_Sign_A",
+    "PressureHazard_03_Sign_B",
+    "PressureHazard_03_Sign_C"
+   ],
+   "initially_active": true,
+   "world_positions_blender": {
+    "PressureHazard_01_Buoy": [
+     3.0,
+     2.0,
+     -0.146
+    ],
+    "PressureHazard_01_Pipe": [
+     0.0,
+     0.0,
+     -0.3
+    ],
+    "PressureHazard_01_Sign_A": [
+     0.0,
+     6.0,
+     0.406
+    ],
+    "PressureHazard_01_Sign_B": [
+     -5.196,
+     -3.0,
+     -0.653
+    ],
+    "PressureHazard_01_Sign_C": [
+     5.196,
+     -3.0,
+     -0.801
+    ],
+    "PressureHazard_02_Buoy": [
+     3.0,
+     2.0,
+     -0.446
+    ]
+   },
+   "recommended_collider": "Trigger zone from PressureHazard_0X marker radius (6 m); visuals no collider",
+   "unity_destination": "Assets/OceanSecrets/Prefabs/Gameplay"
+  }
+ ]
+}

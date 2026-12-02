@@ -1,0 +1,285 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f581337bb1bcf8409dcc47ae8a6ce5e, type: 3}
+  m_Name: MainStory_Mission
+  m_EditorClassIdentifier: Assembly-CSharp::OceanSecrets.Gameplay.MissionDefinition
+  missionId: main_story
+  stages:
+  - id: lab_briefing
+    title: Initial Research
+    sequential: 0
+    objectives:
+    - id: brief.terminal
+      description: Check the research terminal.
+      type: 0
+      flagId: terminal.research_checked
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.lab_terminal
+      optional: 0
+  - id: exp1_prepare
+    title: Dive Preparation
+    sequential: 1
+    objectives:
+    - id: exp1.enter_airlock
+      description: 'Put on your diving suit: go to the airlock.'
+      type: 2
+      flagId: 
+      conditionId: airlock.player_inside
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.airlock
+      optional: 0
+    - id: exp1.close_inner
+      description: Close the inner airlock door.
+      type: 2
+      flagId: 
+      conditionId: airlock.inner_closed_inside
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.airlock
+      optional: 0
+    - id: exp1.suit
+      description: Put on your diving suit.
+      type: 2
+      flagId: 
+      conditionId: player.suit_on
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.airlock
+      optional: 0
+    - id: exp1.flood
+      description: Flood the airlock chamber.
+      type: 2
+      flagId: 
+      conditionId: airlock.flooded
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.airlock
+      optional: 0
+    - id: exp1.open_outer
+      description: Open the outer gate.
+      type: 2
+      flagId: 
+      conditionId: airlock.outer_open
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.station_entrance
+      optional: 0
+    - id: exp1.exit
+      description: Swim out into the ocean.
+      type: 2
+      flagId: 
+      conditionId: player.in_ocean
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.station_entrance
+      optional: 0
+  - id: exp1_collect
+    title: Underwater Expedition
+    sequential: 0
+    objectives:
+    - id: exp1.samples
+      description: Collect 5 research samples.
+      type: 1
+      flagId: 
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 5
+      markerIds:
+      - loc.sample.reef
+      - loc.sample.cave
+      - loc.sample.shipwreck
+      - loc.sample.seabed
+      - loc.sample.openocean
+      optional: 0
+  - id: exp1_return
+    title: Return to the Lab
+    sequential: 1
+    objectives:
+    - id: ret.station
+      description: Return to the research station.
+      type: 2
+      flagId: 
+      conditionId: player.in_station
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.station_entrance
+      optional: 0
+    - id: ret.suit_off
+      description: Remove your diving suit.
+      type: 2
+      flagId: 
+      conditionId: player.suit_off
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.airlock
+      optional: 0
+    - id: ret.deposit
+      description: Return to the laboratory and deposit the samples.
+      type: 0
+      flagId: analyzer.samples_deposited
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.analyzer
+      optional: 0
+  - id: analysis
+    title: Sample Analysis
+    sequential: 0
+    objectives:
+    - id: analysis.run
+      description: Start the sample analysis at the analyzer.
+      type: 0
+      flagId: analysis.interrupted
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.analyzer
+      optional: 0
+  - id: power_failure
+    title: Investigate the Power Failure
+    sequential: 1
+    objectives:
+    - id: pf.flashlight
+      description: Find the emergency flashlight.
+      type: 1
+      flagId: 
+      conditionId: 
+      itemCategory: 2
+      requiredCount: 1
+      markerIds:
+      - loc.flashlight
+      optional: 0
+    - id: pf.diagnose
+      description: Investigate the power diagnostic terminal.
+      type: 0
+      flagId: diagnosis.complete
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.power_console
+      optional: 0
+  - id: repair_prep
+    title: Prepare for Generator Repair
+    sequential: 1
+    objectives:
+    - id: prep.suit
+      description: Put on your diving suit at the airlock.
+      type: 2
+      flagId: 
+      conditionId: player.suit_on
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.airlock
+      optional: 0
+    - id: prep.exit
+      description: 'Begin the repair expedition: exit through the airlock.'
+      type: 2
+      flagId: 
+      conditionId: player.in_ocean
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.station_entrance
+      optional: 0
+  - id: exp2_collect
+    title: Repair Expedition
+    sequential: 0
+    objectives:
+    - id: exp2.parts
+      description: Collect 3 generator repair parts.
+      type: 1
+      flagId: 
+      conditionId: 
+      itemCategory: 1
+      requiredCount: 3
+      markerIds:
+      - loc.part.industrial
+      - loc.part.shipwreck
+      - loc.part.cave
+      optional: 0
+  - id: repair
+    title: Generator Repair
+    sequential: 1
+    objectives:
+    - id: rep.station
+      description: Return to the research station.
+      type: 2
+      flagId: 
+      conditionId: player.in_station
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.station_entrance
+      optional: 0
+    - id: rep.suit_off
+      description: Remove your diving suit.
+      type: 2
+      flagId: 
+      conditionId: player.suit_off
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.airlock
+      optional: 0
+    - id: repair.generator
+      description: Repair the generator.
+      type: 0
+      flagId: generator.repaired
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.generator
+      optional: 0
+  - id: final_research
+    title: Complete Research Analysis
+    sequential: 0
+    objectives:
+    - id: final.analysis
+      description: Resume the research analysis at the analyzer.
+      type: 0
+      flagId: analysis.complete
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 1
+      markerIds:
+      - loc.analyzer
+      optional: 0
+  - id: ending
+    title: Discovery
+    sequential: 0
+    objectives:
+    - id: end.results
+      description: Review the research results
+      type: 0
+      flagId: ending.viewed
+      conditionId: 
+      itemCategory: 0
+      requiredCount: 1
+      markerIds: []
+      optional: 0
